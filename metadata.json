@@ -1,0 +1,6 @@
+{
+  "name": "JS Song Maker",
+  "description": "Professional church Mass song sheets and document creator with Telugu Unicode support, multi-column A4 layouts, and PDF/Word export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
